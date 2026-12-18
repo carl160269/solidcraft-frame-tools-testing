@@ -1,0 +1,41 @@
+# SolidCraft Frame Tools
+
+**Field test 1** · Two companion plug-ins for producing saw schedules, labelling a frame in 3D and identifying laser parts in SolidCraft.
+
+**[Download the field test](https://github.com/carl160269/solidcraft-frame-tools-testing/releases/tag/field-test-1)** · [Supported features](SUPPORTED-FEATURES.md) · [Report a result](https://github.com/carl160269/solidcraft-frame-tools-testing/issues/new/choose)
+
+This is a prerelease. Please start with the example or a copy of a design. Check measurements against approved drawings before ordering material or cutting. Labels add notes to the open design.
+
+## Install both plug-ins
+
+| Download | What it does |
+| --- | --- |
+| [Frame Cut List 0.6.10](https://github.com/carl160269/solidcraft-frame-tools-testing/releases/download/field-test-1/Frame-Cut-List-0.6.10.zip) | Lists visible members and laser parts, summarises stock and manages 3D labels. |
+| [Frame Workshop 0.2.10](https://github.com/carl160269/solidcraft-frame-tools-testing/releases/download/field-test-1/Frame-Workshop-0.2.10.zip) | Exports A4 PDF schedules, assembly illustrations and three CSV formats. |
+
+1. Download the two named ZIPs above. Keep them zipped. GitHub's automatic source archives contain the documentation for this distribution repository.
+2. Open **SolidCraft → Preferences → Plugins** and install each ZIP. Review the requested permissions. The panel uses model information, note controls and storage. Workshop reads geometry and uses the clock for the date.
+3. Open **Weldments** and look for **Frame Cut List** and **Frame Workshop**. You can also find the exports under **File → Export**.
+
+The same ZIPs are intended for Windows, macOS and Linux. Automated checks passed on Windows with SolidCraft 0.67.1. Please tell us which operating system and SolidCraft version you used.
+
+## Try a five-minute check
+
+Open the [example frame](https://github.com/carl160269/solidcraft-frame-tools-testing/releases/download/field-test-1/Example-Frame.sc) in SolidCraft. It measures 1000 × 600 mm over the outside corners and uses 40 × 40 × 3 mm SHS.
+
+1. Open Frame Cut List and refresh visible members. Expect two 1000 mm pieces and two 600 mm pieces, all with opposed 45° mitres. The net length should be **3200 mm** with zero reviews.
+2. Choose **Label members**. Check that each long member carries S01 and each short member S02. Run it again and check that there are still four labels.
+3. Hide one short member and refresh. Expect **2600 mm**. Restore it, refresh and regenerate labels. Expect **3200 mm** again.
+4. Export a PDF and the three CSVs with all four members visible. Compare the references, lengths and quantities with the examples below. Dates and job details may differ.
+
+[Example PDF](https://github.com/carl160269/solidcraft-frame-tools-testing/releases/download/field-test-1/Example-Cut-List.pdf) · [Grouped cuts](https://github.com/carl160269/solidcraft-frame-tools-testing/releases/download/field-test-1/Example-Grouped.csv) · [Individual pieces](https://github.com/carl160269/solidcraft-frame-tools-testing/releases/download/field-test-1/Example-Pieces.csv) · [Material summary](https://github.com/carl160269/solidcraft-frame-tools-testing/releases/download/field-test-1/Example-Materials.csv)
+
+## Tell us how it went
+
+Successful checks are useful too. [Open a field test report](https://github.com/carl160269/solidcraft-frame-tools-testing/issues/new/choose) with your platform, versions and results. We are especially interested in unusual mitres, coping, mounting plates and large frames. A measured part marked **See drawing** still contributes to stock length. An unmeasured review row does not.
+
+Reports are public. Remove customer details, job numbers and private file paths. Share only examples you have permission to publish.
+
+## Licence and credits
+
+Copyright © 2026 Carl Barker. Original project work is available under [MIT](LICENSE-MIT) or [Apache 2.0](LICENSE-APACHE), at your option. See [credits and AI assistance](CREDITS.md), [third-party notices](THIRD-PARTY-NOTICES.md) and the [cJSON licence](cJSON-LICENSE.txt).
