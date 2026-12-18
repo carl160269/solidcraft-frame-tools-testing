@@ -1,3 +1,5 @@
+![Field testers wanted for Frame Cut List and Frame Workshop for SolidCraft. A labelled steel frame and its cut sheet.](assets/Frame-Tools-Field-Test.png)
+
 # SolidCraft Frame Tools
 
 **Field test 1** · Two companion plug-ins for producing saw schedules, labelling a frame in 3D and identifying laser parts in SolidCraft.
