@@ -1,6 +1,6 @@
 # SolidCraft Frame Tools · Field testing
 
-This guide covers Frame Cut List 0.6.10 and Frame Workshop 0.2.10. [Return to the quick start](README.md).
+This guide covers Frame Cut List 0.6.11 and Frame Workshop 0.2.11. [Return to the quick start](README.md).
 
 ## From model to workshop
 
@@ -37,7 +37,7 @@ The examples below come from the regression models. They illustrate the dimensio
 - **Material totals** are net measured lengths by section. Allow separately for saw kerf, trimming, waste and stock lengths. The plug-ins do not optimise bar nesting.
 - **End A and End B** use 90° for a square end. Check the angle convention on the saw. Recognised cuts include single, parallel and opposed mitres. RHS cuts across different faces stay separate even when the length and angles match.
 - **Orientation** matters. Use the diagrams and long-face indications where available. Check angle toes, channel webs and flange positions against the drawing. Recognised perpendicular SHS mitres can show a 90° turn. Perpendicular RHS mitres require a drawing check. Arbitrary profile rotations and compound cuts are outside the verified combinations.
-- **Fishmouths and copes** can retain a measured length. Recognised fishmouths may show mating diameter and angle. Stepped SHS copes and other complex ends can be marked **Coped – see dwg**. No wraparound template or machining path is supplied.
+- **Fishmouths and copes** can retain a measured length. Centred double fishmouths on a smaller tube meeting larger rails at right angles use the actual tip-to-tip length. Each end reports its mating diameter when different from the stock. Offset or oblique mixed-diameter cuts may need manual measurement. Stepped SHS copes and other complex ends can be marked **Coped – see dwg**. No wraparound template or machining path is supplied.
 - **Drilling and cut-outs** are secondary operations. Where recognised, the list retains the stock length and flags affected quantities. Pieces in one saw group may need different work after sawing. Use drawings for hole positions and cut-out details. Cuts through several faces, radii, flanges or a web may prevent measurement.
 
 ### Reading the results
